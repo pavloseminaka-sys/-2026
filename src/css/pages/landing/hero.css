@@ -1,0 +1,25 @@
+.hero .container {
+    display: flex;
+}
+.container {
+}
+
+.hero__div__context{
+    display: flex;
+    flex-direction: column;
+}
+
+.hero__title {
+}
+.hero__subtitle {
+}
+.hero__description {
+}
+.hero__div {
+}
+.hero__button {
+}
+.hero__button__try {
+}
+.hero__button__free {
+}
