@@ -1,0 +1,10 @@
+@import '../base/reset.css';
+@import '../base/vars.css';
+@import '../base/base.css';
+
+@import '../components/header.css';
+@import '../components/footer.css';
+
+@import './info/view.css';
+@import './info/specs_clouds.css';
+@import './info/specs_clouds.css';
