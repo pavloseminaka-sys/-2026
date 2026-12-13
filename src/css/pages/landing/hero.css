@@ -1,25 +1,73 @@
+.hero{
+    background-color:#e5a922;
+    padding: 60px 0 80px;
+}
 .hero .container {
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
 }
 .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
 }
 
 .hero__div__context{
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
+    max-width: 540px;
 }
 
 .hero__title {
+font-size: 56px;
+font-weight: 700;
+line-height: 1.1;
+color: #1e252b;
+margin-bottom: 16px;
 }
 .hero__subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e252b;
+    margin-bottom: 12px;
 }
 .hero__description {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #2c353d;
+    margin-bottom: 28px;
 }
 .hero__div {
+    display: flex;
+    align-items: center;
+    gap: 16px;
 }
 .hero__button {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 2px solid #1e252b;
+    transition: all 0.3s ease;
 }
 .hero__button__try {
+   background-color: #1e252b;
+    color: #ffffff;
 }
+.hero__button__try:hover {
+   background-color: transparent;
+    color: #1e252b;
+}
+
 .hero__button__free {
+    background-color: transparent;
+    color: #1e252b;
+}
+.hero__button__free:hover {
+     background-color: #1e252b;
+    color: #ffffff;
 }
