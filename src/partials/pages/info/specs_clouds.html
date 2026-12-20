@@ -1,0 +1,91 @@
+<section class="specs">
+  <!-- Хвилі зверху і знизу -->
+  <svg class="specs__wave specs__wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40C180 0 360 0 540 20S900 70 1140 50 1360 10 1440 30V0H0Z" />
+  </svg>
+  <svg class="specs__wave specs__wave--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 50C200 10 420 10 640 30S1000 70 1200 40 1380 20 1440 40V80H0Z" />
+  </svg>
+
+  <!-- Спільна форма хмарки -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="specs-cloud" viewBox="0 0 200 130">
+      <circle cx="62" cy="78" r="34" />
+      <circle cx="105" cy="52" r="44" />
+      <circle cx="150" cy="80" r="34" />
+      <rect x="28" y="78" width="146" height="38" rx="19" />
+    </symbol>
+  </svg>
+
+  <div class="container specs__container">
+    <h2 class="specs__title">Spec's clouds</h2>
+
+    <ul class="specs__list">
+      <li class="specs__item specs__item--rain-short">
+        <div class="specs__cloud">
+          <svg class="specs__cloud-bg" aria-hidden="true"><use href="#specs-cloud" /></svg>
+          <div class="specs__cloud-content">
+            <svg class="specs__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M6.5 19a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 17.4 9.1 4.9 4.9 0 0 1 17.5 19Zm4.2-3.6 4.6-4.6-1.2-1.2-3.4 3.4-1.6-1.6-1.2 1.2Z" />
+            </svg>
+            <p class="specs__text">
+              Accurate and reliable weather forecasts powered by cloud computing
+            </p>
+          </div>
+        </div>
+        <div class="specs__rain" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      </li>
+
+      <li class="specs__item specs__item--sun specs__item--rain-long">
+        <div class="specs__sun" aria-hidden="true"></div>
+        <div class="specs__cloud">
+          <svg class="specs__cloud-bg" aria-hidden="true"><use href="#specs-cloud" /></svg>
+          <div class="specs__cloud-content">
+            <svg class="specs__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 11a8 8 0 0 0-14-4L4 9" />
+              <path d="M4 4v5h5" />
+              <path d="M4 13a8 8 0 0 0 14 4l2-2" />
+              <path d="M20 20v-5h-5" />
+            </svg>
+            <p class="specs__text">
+              Compatible with various devices and platforms, including smart home systems
+            </p>
+          </div>
+        </div>
+        <div class="specs__rain" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      </li>
+
+      <li class="specs__item">
+        <div class="specs__cloud">
+          <svg class="specs__cloud-bg" aria-hidden="true"><use href="#specs-cloud" /></svg>
+          <div class="specs__cloud-content">
+            <svg class="specs__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="8" height="8" rx="2" fill="currentColor" />
+              <rect x="13" y="3" width="8" height="8" rx="2" fill="currentColor" />
+              <rect x="3" y="13" width="8" height="8" rx="2" fill="currentColor" />
+              <rect x="13" y="13" width="8" height="8" rx="2" fill="currentColor" />
+            </svg>
+            <p class="specs__text">
+              Interactive and user-friendly interface with stunning graphics and animations
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="specs__item specs__item--bar">
+        <div class="specs__cloud">
+          <svg class="specs__cloud-bg" aria-hidden="true"><use href="#specs-cloud" /></svg>
+          <div class="specs__cloud-content">
+            <svg class="specs__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 2a1.5 1.5 0 0 1 1.5 1.5v.7A6 6 0 0 1 18 10v4l2 3v1H4v-1l2-3v-4a6 6 0 0 1 4.5-5.8v-.7A1.5 1.5 0 0 1 12 2Zm0 20a2.5 2.5 0 0 1-2.45-2h4.9A2.5 2.5 0 0 1 12 22Z" />
+            </svg>
+            <p class="specs__text">
+              Customizable alerts and notifications for different weather conditions
+            </p>
+          </div>
+        </div>
+        <div class="specs__line" aria-hidden="true"></div>
+      </li>
+    </ul>
+  </div>
+</section>
